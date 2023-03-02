@@ -1,6 +1,5 @@
 ## Additional changes
 - Fix Vagrantfile ([69de91a](https://github.com/polyamspace/mastodon/commit/69de91a94c3e2f19a5c55722c3cdd639a0a6fb9d))
-- Fix most lint issues ([PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
 - Remove serialisation of statuses_count ([PR #36](https://github.com/polyamspace/mastodon/pull/36))
 - Add additional paths to stylelint ignoreFiles ([PR #44](https://github.com/polyamspace/mastodon/pull/44))
 - Reset language to default when cancelling a reply ([PR #61](https://github.com/polyamspace/mastodon/pull/61))
@@ -55,3 +54,4 @@
 - Add option to make landing page /about ([upstream/#2087](https://github.com/glitch-soc/mastodon/pull/2087), originally [25131ba](https://github.com/polyamspace/mastodon/commit/25131baa59caad3976378a91278b6ba30c685274), [526d437](https://github.com/polyamspace/mastodon/pull/13/commits/526d437af2adda52d55701123b4f2e52aa007516))
 - Add dropdown menu item to open admin interface for remote domains ([upstream/#2071](https://github.com/glitch-soc/mastodon/pull/2071), originally [PR #8](https://github.com/polyamspace/mastodon/pull/8))
 - Add role badges to web interface ([upstream/#2096](https://github.com/glitch-soc/mastodon/pull/2096), originally [543301a](https://github.com/polyamspace/mastodon/commit/543301a5c09485f91a1ef976f5404182dd2d2354), [d86bef9](https://github.com/polyamspace/mastodon/commit/d86bef912d3a9e76ce79ed5778d83ad60780bcc0), [9edeb60](https://github.com/polyamspace/mastodon/commit/9edeb6087908e21a257854a7424c5e58148e4323))
+- Fix most lint issues ([upstream/#2119](https://github.com/glitch-soc/mastodon/pull/2119), originally [PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
