@@ -13,6 +13,7 @@
 - Add setting to customise favicon ([PR #7](https://github.com/polyamspace/mastodon/pull/7))
 - Add admin user setting override ([PR #9](https://github.com/polyamspace/mastodon/pull/9))
 - Add setting to overwrite publish button text ([PR #27](https://github.com/polyamspace/mastodon/pull/27))
+- Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
 
 ### Features
 - Add exclusive lists ([PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
