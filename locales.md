@@ -1,0 +1,102 @@
+The following strings have been added to polyam-glitch:
+
+### en.yml
+```yml
+admin:
+  action_logs:
+    action_types:
+      create_registration_filter: Create Registration Text Filter
+      destroy_registration_filter: Destroy Registration Text Filter
+      update_registration_filter: Update Registration Text Filter
+    actions:
+      create_registration_filter_html: "%{name} blocked registrations with request text matching %{target}"
+      destroy_registration_filter_html: "%{name} unblocked registrations with request text matching %{target}"
+      update_registration_filter_html: "%{name} updated registration filter blocking request text matching %{target}"
+  registration_filters:
+    add_new: Add new filter
+    created_msg: Registration text filter successfully created!
+    delete: Delete
+    description_html: Registration text filters allow you to automatically reject new user registrations based on their invite request text, that is their response to the “Why do you want to join?” prompt. This can be used to cut down on registration spam.
+    destroyed_msg: Registration text filter successfully destroyed!
+    edit:
+      title: Edit registration text filter
+    empty: No registration text filter found.
+    new:
+      create: Create registration text filter
+      title: New registration text filter
+    phrase: Keyword, phrase or regular expression
+    phrase_hint: Forbid registration of new users whose answer to the “Why do you want to join?” prompt contains text that matches this keyword, phrase or regular expression.
+    title: Registration text filters
+    type:
+      title: Filter type
+    types:
+      regexp: Regular Expression
+      regexp_hint: Use regular expressions if you want to filter registrations featuring more advanced patterns.
+      text: Simple text
+      text_hint: Use this for simple recurring keywords and if you do not know regular expressions.
+    updated_msg: Registration text filter successfully updated!
+  roles:
+    privileges:
+      change_max_use: Change Max Use
+      change_max_use_description: Allows users to change max uses of invites
+  settings:
+    default_norss:
+      desc_html: Affects all users who have not changed this setting themselves
+      title: Opt users out of having an RSS feed of their public toots by default
+    default_show_application:
+      desc_html: Affects all users who have not changed this setting themselves
+      title: Disclose application used to send toots
+    discovery:
+      rss: RSS
+      search: Search
+    trending_status_sensitive:
+      desc_html: When trending toots are enable, allow toots with sensitive media to be elibible. Changes to this setting are not retroactive.
+      title: Allow toots with sensitive media to trend
+notification_mailer:
+  reaction:
+    body: "%{name} reacted to your toot:"
+    subject: "%{name} reacted to your toot"
+    title: New reaction
+regex_validator:
+   invalid_regexp: 'error parsing regular expression: %{error}'
+sounds:
+  default: Boop
+  laser: Laser
+users:
+  invalid_invite_request_text: This text includes forbidden words or expressions
+```
+
+### simple_form.en.yml
+```yml
+simple_form:
+  hints:
+    defaults:
+      setting_norss: Mastodon offers an RSS feed of all public toots by default.
+    form_admin_settings:
+      publish_button_text: Overrides the text of the publish button.
+      search_preview: Logged out visitors will be able to use the search bar.
+    invite:
+      comment: Optional. You can enter for whom the invite is for, or reason for creating it
+  labels:
+    defaults:
+      setting_norss: Disable RSS feed for your public toots
+      setting_notification_sound: Notification Sound
+      setting_visible_reactions: Number of visible emoji reactions
+    form_admin_settings:
+      publish_button_text: Publish button text
+      search_preview: Allow unauthenticated access to search
+```
+### en.json
+```json
+"account.request_follow": "Request follow",
+"footer.documentation": "Documentation",
+"lists.exclusive": "Hide users on this list from home timeline",
+"notification.reaction": "{name} reacted to your toot",
+"notifications.column_settings.reaction": "Reactions",
+"notifications.filter.reactions": "Reactions",
+"reply_indicator.reply_to": "Replying to:",
+"search.disabled": "Search disabled",
+"status.is_thread": "This toot is part of a thread",
+"status.react": "React",
+"video.alt": "Show alt-text",
+```
