@@ -26,6 +26,7 @@ admin:
       title: New registration text filter
     phrase: Keyword, phrase or regular expression
     phrase_hint: Forbid registration of new users whose answer to the “Why do you want to join?” prompt contains text that matches this keyword, phrase or regular expression.
+    text: Text
     title: Registration text filters
     type:
       title: Filter type
@@ -52,6 +53,9 @@ admin:
     trending_status_sensitive:
       desc_html: When trending toots are enable, allow toots with sensitive media to be elibible. Changes to this setting are not retroactive.
       title: Allow toots with sensitive media to trend
+invites:
+  table:
+    comment: Comment
 notification_mailer:
   reaction:
     body: "%{name} reacted to your toot:"
