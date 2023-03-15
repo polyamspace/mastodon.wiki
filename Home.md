@@ -44,6 +44,7 @@
 - Fix scrolling to top in simple UI when viewing accounts ([PR #59](https://github.com/polyamspace/mastodon/pull/59), [PR #60](https://github.com/polyamspace/mastodon/pull/60))
 - Add background to code blocks ([PR #67](https://github.com/polyamspace/mastodon/pull/67))
 - Add polyam-glitch label to some settings ([PR #74](https://github.com/polyamspace/mastodon/pull/74))
+- Add "Replying to:" text to reply-indicator ([PR #77](https://github.com/polyamspace/mastodon/pull/77))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
