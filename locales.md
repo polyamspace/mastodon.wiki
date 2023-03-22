@@ -94,6 +94,7 @@ simple_form:
 ```json
 "account.request_follow": "Request follow",
 "footer.documentation": "Documentation",
+"home.column_settings.show_threads": "Show threads",
 "lists.exclusive": "Hide users on this list from home timeline",
 "notification.reaction": "{name} reacted to your toot",
 "notifications.column_settings.reaction": "Reactions",
