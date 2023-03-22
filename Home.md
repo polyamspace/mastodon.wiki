@@ -47,6 +47,7 @@
 - Add "Replying to:" text to reply-indicator ([PR #77](https://github.com/polyamspace/mastodon/pull/77))
 - Add toggles for "show boosts" and "show replies" to public timelines when enabled ([PR #88](https://github.com/polyamspace/mastodon/pull/88))
 - Exclude threads from "Show replies" toggle ([PR #89](https://github.com/polyamspace/mastodon/pull/89))
+- Add "Show threads" setting to home timeline ([PR #90](https://github.com/polyamspace/mastodon/pull/90))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
