@@ -22,6 +22,7 @@
 - Add syntax highlighting to code blocks ([PR #20](https://github.com/polyamspace/mastodon/pull/20))
 - Add emoji reactions ([PR #21](https://github.com/polyamspace/mastodon/pull/21))
 - Add alt-text modal ([PR #34](https://github.com/polyamspace/mastodon/pull/34))
+- Add alt-text reminder modal ([PR #94](https://github.com/polyamspace/mastodon/pull/94))
 
 ### UI changes
 - Add missing column header to about ([2c0af93](https://github.com/polyamspace/mastodon/commit/2c0af93e4e8d969861a978e8fc042b77b25faf6d))
