@@ -92,6 +92,7 @@ simple_form:
 ```
 ### en.json
 ```json
+"account.featured_tags.empty": "This user doesn't feature any hashtags yet.",
 "account.request_follow": "Request follow",
 "compose_form.alt_text_warning.header": "Your attachments are missing a description!",
 "compose_form.alt_text_warning.message": "Descriptions are for users who are deaf, hard of hearing, blind, or have low vision that prevent them from seeing or hearing an image, video, or audio file. It's recommended that you provide a description for all attached media files so everyone can enjoy using Mastodon.",
