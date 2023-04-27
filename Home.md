@@ -50,6 +50,7 @@
 - Exclude threads from "Show replies" toggle ([PR #89](https://github.com/polyamspace/mastodon/pull/89))
 - Add "Show threads" setting to home timeline ([PR #90](https://github.com/polyamspace/mastodon/pull/90))
 - Add featured tags to profiles ([PR #103](https://github.com/polyamspace/mastodon/pull/103))
+- Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
