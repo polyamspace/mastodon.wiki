@@ -8,7 +8,7 @@
 
 ### Admin features
 - Add option to limit max number of uses for invites to 1 ([c626e09](https://github.com/polyamspace/mastodon/commit/c626e09c3907e0f1a0b1d1f47aadb2dcb50efc29), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
-- Add option to disable search for logged out users ([9bcf12b](https://github.com/polyamspace/mastodon/commit/9bcf12bf10e32d41b90f6b0d64613f096f8b8fe7), [09c3650](https://github.com/polyamspace/mastodon/pull/13/commits/09c365022eb7afc80076653d0a852c1a9afcf2ac))
+- Add option to disable search for logged out users ([9bcf12b](https://github.com/polyamspace/mastodon/commit/9bcf12bf10e32d41b90f6b0d64613f096f8b8fe7), [09c3650](https://github.com/polyamspace/mastodon/pull/13/commits/09c365022eb7afc80076653d0a852c1a9afcf2ac), [PR #136](https://github.com/polyamspace/mastodon/pull/136))
 - Add account request text filter ([PR #2](https://github.com/polyamspace/mastodon/pull/2), [9f55560](https://github.com/polyamspace/mastodon/pull/13/commits/9f55560d7ef3ce9e6a42b95faf59bb6529f41d01))
 - Add setting to customise favicon ([PR #7](https://github.com/polyamspace/mastodon/pull/7))
 - Add admin user setting override ([PR #9](https://github.com/polyamspace/mastodon/pull/9))
