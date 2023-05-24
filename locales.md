@@ -38,8 +38,8 @@ admin:
     updated_msg: Registration text filter successfully updated!
   roles:
     privileges:
-      change_max_use: Change Max Use
-      change_max_use_description: Allows users to change max uses of invites
+      bypass_invite_limits: Bypass invite restrictions
+      bypass_invite_limits_description: Allows users to create unlimited invites with unlimited uses
   settings:
     default_norss:
       desc_html: Affects all users who have not changed this setting themselves
@@ -54,6 +54,9 @@ admin:
       desc_html: When trending toots are enable, allow toots with sensitive media to be elibible. Changes to this setting are not retroactive.
       title: Allow toots with sensitive media to trend
 invites:
+  errors:
+    daily_limit_reached: Daily limit of created invites reached
+    limit_reached: Maximum number of active invites reached
   table:
     comment: Comment
 notification_mailer:
@@ -94,6 +97,7 @@ simple_form:
 ```json
 "account.featured_tags.empty": "This user doesn't feature any hashtags yet.",
 "account.request_follow": "Request follow",
+"column.reacted_by": "Reacted by",
 "compose_form.alt_text_warning.header": "Your attachments are missing a description!",
 "compose_form.alt_text_warning.message": "Descriptions are for users who are deaf, hard of hearing, blind, or have low vision that prevent them from seeing or hearing an image, video, or audio file. It's recommended that you provide a description for all attached media files so everyone can enjoy using Mastodon.",
 "footer.documentation": "Documentation",
@@ -106,5 +110,6 @@ simple_form:
 "search.disabled": "Search disabled",
 "status.is_thread": "This toot is part of a thread",
 "status.react": "React",
+"status.reactions.empty": "No one has reacted to this toot yet. When someone does, they will show up here.",
 "video.alt": "Show alt-text",
 ```
