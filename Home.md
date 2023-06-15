@@ -17,7 +17,6 @@
 - Add further restrictions on user created invites ([PR #137](https://github.com/polyamspace/mastodon/pull/137))
 
 ### Features
-- Add exclusive lists ([PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
 - Add new sounds and allow user to select notification sound ([PR #3](https://github.com/polyamspace/mastodon/pull/3))
 - Add setting to disable RSS feed ([PR #11](https://github.com/polyamspace/mastodon/pull/11))
 - Add syntax highlighting to code blocks ([PR #20](https://github.com/polyamspace/mastodon/pull/20))
@@ -68,3 +67,4 @@
 - Add dropdown menu item to open admin interface for remote domains ([upstream/#2071](https://github.com/glitch-soc/mastodon/pull/2071), originally [PR #8](https://github.com/polyamspace/mastodon/pull/8))
 - Add role badges to web interface ([upstream/#2096](https://github.com/glitch-soc/mastodon/pull/2096), originally [543301a](https://github.com/polyamspace/mastodon/commit/543301a5c09485f91a1ef976f5404182dd2d2354), [d86bef9](https://github.com/polyamspace/mastodon/commit/d86bef912d3a9e76ce79ed5778d83ad60780bcc0), [9edeb60](https://github.com/polyamspace/mastodon/commit/9edeb6087908e21a257854a7424c5e58148e4323))
 - Fix most lint issues ([upstream/#2119](https://github.com/glitch-soc/mastodon/pull/2119), originally [PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
+- Add exclusive lists ([upstream/#2246](https://github.com/glitch-soc/mastodon/pull/2246), originally [PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
