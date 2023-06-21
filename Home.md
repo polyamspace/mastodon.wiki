@@ -52,6 +52,7 @@
 - Add "Show threads" setting to home timeline ([PR #90](https://github.com/polyamspace/mastodon/pull/90))
 - Add featured tags to profiles ([PR #103](https://github.com/polyamspace/mastodon/pull/103))
 - Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
+- Update custom emoji upload form ([PR #155](https://github.com/polyamspace/mastodon/pull/155))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
