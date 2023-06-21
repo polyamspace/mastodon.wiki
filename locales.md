@@ -12,6 +12,10 @@ admin:
       create_registration_filter_html: "%{name} blocked registrations with request text matching %{target}"
       destroy_registration_filter_html: "%{name} unblocked registrations with request text matching %{target}"
       update_registration_filter_html: "%{name} updated registration filter blocking request text matching %{target}"
+  custom_emojis:
+    category_hint: Optional. Assign the emoji to a category.
+    visible_in_picker: Show in emoji picker
+    visible_in_picker_hint: Makes this emoji available in the emoji picker and API.
   registration_filters:
     add_new: Add new filter
     created_msg: Registration text filter successfully created!
