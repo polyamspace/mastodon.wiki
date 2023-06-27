@@ -53,6 +53,7 @@
 - Add featured tags to profiles ([PR #103](https://github.com/polyamspace/mastodon/pull/103))
 - Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
 - Update custom emoji upload form ([PR #155](https://github.com/polyamspace/mastodon/pull/155))
+- Add new suspended filter to domain blocks ([PR #160](https://github.com/polyamspace/mastodon/pull/160))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
