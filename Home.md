@@ -2,7 +2,6 @@
 - Fix Vagrantfile ([69de91a](https://github.com/polyamspace/mastodon/commit/69de91a94c3e2f19a5c55722c3cdd639a0a6fb9d))
 - Remove serialisation of statuses_count ([PR #36](https://github.com/polyamspace/mastodon/pull/36))
 - Add additional paths to stylelint ignoreFiles ([PR #44](https://github.com/polyamspace/mastodon/pull/44))
-- Reset language to default when cancelling a reply ([PR #61](https://github.com/polyamspace/mastodon/pull/61))
 - Remove public access to streaming API ([PR #65](https://github.com/polyamspace/mastodon/pull/65))
 
 
@@ -55,6 +54,7 @@
 - Update custom emoji upload form ([PR #155](https://github.com/polyamspace/mastodon/pull/155))
 - Add new suspended filter to domain blocks ([PR #160](https://github.com/polyamspace/mastodon/pull/160))
 - Disable confirmation screen when suspending a domain ([PR #161](https://github.com/polyamspace/mastodon/pull/161))
+- Do not link to remote domains in audit log for blocks ([PR #172](https://github.com/polyamspace/mastodon/pull/172))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
@@ -71,3 +71,4 @@
 - Add role badges to web interface ([upstream/#2096](https://github.com/glitch-soc/mastodon/pull/2096), originally [543301a](https://github.com/polyamspace/mastodon/commit/543301a5c09485f91a1ef976f5404182dd2d2354), [d86bef9](https://github.com/polyamspace/mastodon/commit/d86bef912d3a9e76ce79ed5778d83ad60780bcc0), [9edeb60](https://github.com/polyamspace/mastodon/commit/9edeb6087908e21a257854a7424c5e58148e4323))
 - Fix most lint issues ([upstream/#2119](https://github.com/glitch-soc/mastodon/pull/2119), originally [PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
 - Add exclusive lists ([upstream/#2246](https://github.com/glitch-soc/mastodon/pull/2246), originally [PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
+- Reset language to default when cancelling a reply ([upstream/#2114](https://github.com/glitch-soc/mastodon/pull/2114), originally [PR #61](https://github.com/polyamspace/mastodon/pull/61))
