@@ -59,6 +59,7 @@
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
 - Oatstodon ([PR #76](https://github.com/polyamspace/mastodon/pull/76))
+- Homogay ([PR #173](https://github.com/polyamspace/mastodon/pull/173))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
