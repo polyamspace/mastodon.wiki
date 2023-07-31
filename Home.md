@@ -75,3 +75,4 @@
 - Fix most lint issues ([upstream/#2119](https://github.com/glitch-soc/mastodon/pull/2119), originally [PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
 - Add exclusive lists ([upstream/#2246](https://github.com/glitch-soc/mastodon/pull/2246), originally [PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
 - Reset language to default when cancelling a reply ([upstream/#2114](https://github.com/glitch-soc/mastodon/pull/2114), originally [PR #61](https://github.com/polyamspace/mastodon/pull/61))
+- Fix public timeline not indicating new toots when `onlyRemote` or `allowLocalOnly` is enabled ([upstream/#2336](https://github.com/glitch-soc/mastodon/pull/2336), originally [PR #193](https://github.com/polyamspace/mastodon/pull/193))
