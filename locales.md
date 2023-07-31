@@ -57,6 +57,8 @@ admin:
     trending_status_sensitive:
       desc_html: When trending toots are enable, allow toots with sensitive media to be elibible. Changes to this setting are not retroactive.
       title: Allow toots with sensitive media to trend
+appearance:
+  toot_layout: Toot layout
 invites:
   errors:
     daily_limit_reached: Daily limit of created invites reached
