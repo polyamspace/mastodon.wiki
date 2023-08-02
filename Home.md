@@ -57,6 +57,7 @@
 - Disable confirmation screen when suspending a domain ([PR #161](https://github.com/polyamspace/mastodon/pull/161))
 - Do not link to remote domains in audit log for blocks ([PR #172](https://github.com/polyamspace/mastodon/pull/172))
 - Add refresh button to detailed status view ([PR #188](https://github.com/polyamspace/mastodon/pull/188))
+- Add enabled/disabled filter to custom emojis ([PR #196](https://github.com/polyamspace/mastodon/pull/196))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
