@@ -26,9 +26,10 @@
 - Add list of who reacted to a toot ([PR #141](https://github.com/polyamspace/mastodon/pull/141))
 
 ### UI changes
+
+#### Frontend
 - Add missing column header to about ([2c0af93](https://github.com/polyamspace/mastodon/commit/2c0af93e4e8d969861a978e8fc042b77b25faf6d))
 - Rename "Publish" to "Toot" ([7357b83](https://github.com/polyamspace/mastodon/commit/7357b8379f05182bf64b6f6e420cf5a93f91820e))
-- Re-add comments to invite form ([e22f6c6](https://github.com/polyamspace/mastodon/commit/e22f6c69aff4a450220e7c83b8181b7c60fbccd4), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
 - Use a different icon for threads ([891b870](https://github.com/polyamspace/mastodon/commit/891b870cec03213a561593d83afad9f77b13beb3))
 - Add missing logout link to footer ([99bfd89](https://github.com/polyamspace/mastodon/commit/99bfd89dc9cc54e0c6073e449215e9ef63b84150))
 - Show instance description in about when available ([0084e59](https://github.com/polyamspace/mastodon/commit/0084e592f1cb8061738d5ea81e16a1292457c163))
@@ -36,7 +37,6 @@
 - Replace "Get the app" with "Documentation" in footer ([b991737](https://github.com/polyamspace/mastodon/commit/b99173737d85ba5a0f881d688f8203c44646c4f1))
 - Remove frontend limit of featured tags ([PR #4](https://github.com/polyamspace/mastodon/pull/4))
 - Add visual indicator that image has alt text ([PR #5](https://github.com/polyamspace/mastodon/pull/5))
-- Add styling for glitch-soc label to vanilla flavour ([PR #16](https://github.com/polyamspace/mastodon/pull/16))
 - Rename "post" to "toot" ([PR #23](https://github.com/polyamspace/mastodon/pull/23))
 - Replace emoji picker emoji with a blobcat ([PR #24](https://github.com/polyamspace/mastodon/pull/24))
 - Replace "Follow" with "Request follow" for locked accounts ([PR #26](https://github.com/polyamspace/mastodon/pull/26))
@@ -45,18 +45,22 @@
 - Remove `contain: strict;` from empty-column-indicator ([PR #58](https://github.com/polyamspace/mastodon/pull/58))
 - Fix scrolling to top in simple UI when viewing accounts ([PR #59](https://github.com/polyamspace/mastodon/pull/59), [PR #60](https://github.com/polyamspace/mastodon/pull/60))
 - Add background to code blocks ([PR #67](https://github.com/polyamspace/mastodon/pull/67))
-- Add polyam-glitch label to some settings ([PR #74](https://github.com/polyamspace/mastodon/pull/74))
 - Add "Replying to:" text to reply-indicator ([PR #77](https://github.com/polyamspace/mastodon/pull/77))
 - Add toggles for "show boosts" and "show replies" to public timelines when enabled ([PR #88](https://github.com/polyamspace/mastodon/pull/88))
 - Exclude threads from "Show replies" toggle ([PR #89](https://github.com/polyamspace/mastodon/pull/89))
 - Add "Show threads" setting to home timeline ([PR #90](https://github.com/polyamspace/mastodon/pull/90))
 - Add featured tags to profiles ([PR #103](https://github.com/polyamspace/mastodon/pull/103))
 - Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
+- Add refresh button to detailed status view ([PR #188](https://github.com/polyamspace/mastodon/pull/188))
+
+#### Backend
+- Re-add comments to invite form ([e22f6c6](https://github.com/polyamspace/mastodon/commit/e22f6c69aff4a450220e7c83b8181b7c60fbccd4), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
+- Add styling for glitch-soc label to vanilla flavour ([PR #16](https://github.com/polyamspace/mastodon/pull/16))
+- Add polyam-glitch label to some settings ([PR #74](https://github.com/polyamspace/mastodon/pull/74))
 - Update custom emoji upload form ([PR #155](https://github.com/polyamspace/mastodon/pull/155))
 - Add new suspended filter to domain blocks ([PR #160](https://github.com/polyamspace/mastodon/pull/160))
 - Disable confirmation screen when suspending a domain ([PR #161](https://github.com/polyamspace/mastodon/pull/161))
 - Do not link to remote domains in audit log for blocks ([PR #172](https://github.com/polyamspace/mastodon/pull/172))
-- Add refresh button to detailed status view ([PR #188](https://github.com/polyamspace/mastodon/pull/188))
 - Add enabled/disabled filter to custom emojis ([PR #196](https://github.com/polyamspace/mastodon/pull/196))
 
 ### Themes
