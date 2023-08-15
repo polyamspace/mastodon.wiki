@@ -36,7 +36,6 @@
 - Add missing column header to privacy policy ([19230fb](https://github.com/polyamspace/mastodon/commit/19230fb7d678ec1a3d4896273491c6c2e4f2ffa3))
 - Replace "Get the app" with "Documentation" in footer ([b991737](https://github.com/polyamspace/mastodon/commit/b99173737d85ba5a0f881d688f8203c44646c4f1))
 - Remove frontend limit of featured tags ([PR #4](https://github.com/polyamspace/mastodon/pull/4))
-- Add visual indicator that image has alt text ([PR #5](https://github.com/polyamspace/mastodon/pull/5))
 - Rename "post" to "toot" ([PR #23](https://github.com/polyamspace/mastodon/pull/23))
 - Replace emoji picker emoji with a blobcat ([PR #24](https://github.com/polyamspace/mastodon/pull/24))
 - Replace "Follow" with "Request follow" for locked accounts ([PR #26](https://github.com/polyamspace/mastodon/pull/26))
@@ -80,4 +79,5 @@
 - Fix most lint issues ([upstream/#2119](https://github.com/glitch-soc/mastodon/pull/2119), originally [PR #10](https://github.com/polyamspace/mastodon/pull/10), [PR #22](https://github.com/polyamspace/mastodon/pull/22), [PR #49](https://github.com/polyamspace/mastodon/pull/49))
 - Add exclusive lists ([upstream/#2246](https://github.com/glitch-soc/mastodon/pull/2246), originally [PR #1](https://github.com/polyamspace/mastodon/pull/1), [PR #51](https://github.com/polyamspace/mastodon/pull/51))
 - Reset language to default when cancelling a reply ([upstream/#2114](https://github.com/glitch-soc/mastodon/pull/2114), originally [PR #61](https://github.com/polyamspace/mastodon/pull/61))
+- Add visual indicator that image has alt text ([upstream/#2215](https://github.com/glitch-soc/mastodon/pull/2215), originally [PR #5](https://github.com/polyamspace/mastodon/pull/5))
 - Fix public timeline not indicating new toots when `onlyRemote` or `allowLocalOnly` is enabled ([upstream/#2336](https://github.com/glitch-soc/mastodon/pull/2336), originally [PR #193](https://github.com/polyamspace/mastodon/pull/193))
