@@ -84,7 +84,7 @@ users:
 simple_form:
   hints:
     defaults:
-      setting_norss: Mastodon offers an RSS feed of all public toots by default.
+      setting_enable_rss: Mastodon offers an RSS feed of all public toots by default.
     form_admin_settings:
       publish_button_text: Overrides the text of the publish button.
       search_preview: Logged out visitors will be able to use the search bar.
@@ -92,7 +92,7 @@ simple_form:
       comment: Optional. You can enter for whom the invite is for, or reason for creating it
   labels:
     defaults:
-      setting_norss: Disable RSS feed for your public toots
+      setting_enable_rss: Enable RSS feed for your public toots
       setting_notification_sound: Notification Sound
       setting_visible_reactions: Number of visible emoji reactions
     form_admin_settings:
