@@ -4,6 +4,7 @@
 - Add additional paths to stylelint ignoreFiles ([PR #44](https://github.com/polyamspace/mastodon/pull/44))
 - Remove public access to streaming API ([PR #65](https://github.com/polyamspace/mastodon/pull/65))
 - Fix scope order warning in trends RefreshScheduler ([PR #191](https://github.com/polyamspace/mastodon/pull/191))
+- Use display name when adding featured tag from suggestion ([PR #211](https://github.com/polyamspace/mastodon/pull/211))
 
 
 ### Admin features
