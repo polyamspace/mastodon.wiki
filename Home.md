@@ -1,11 +1,4 @@
 ## Additional changes
-- Fix Vagrantfile ([69de91a](https://github.com/polyamspace/mastodon/commit/69de91a94c3e2f19a5c55722c3cdd639a0a6fb9d))
-- Remove serialisation of statuses_count ([PR #36](https://github.com/polyamspace/mastodon/pull/36))
-- Add additional paths to stylelint ignoreFiles ([PR #44](https://github.com/polyamspace/mastodon/pull/44))
-- Remove public access to streaming API ([PR #65](https://github.com/polyamspace/mastodon/pull/65))
-- Fix scope order warning in trends RefreshScheduler ([PR #191](https://github.com/polyamspace/mastodon/pull/191))
-- Use display name when adding featured tag from suggestion ([PR #211](https://github.com/polyamspace/mastodon/pull/211))
-
 
 ### Admin features
 - Add option to limit max number of uses for invites to 1 ([c626e09](https://github.com/polyamspace/mastodon/commit/c626e09c3907e0f1a0b1d1f47aadb2dcb50efc29), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
@@ -61,11 +54,23 @@
 - Disable confirmation screen when suspending a domain ([PR #161](https://github.com/polyamspace/mastodon/pull/161))
 - Do not link to remote domains in audit log for blocks ([PR #172](https://github.com/polyamspace/mastodon/pull/172))
 - Add enabled/disabled filter to custom emojis ([PR #196](https://github.com/polyamspace/mastodon/pull/196))
+- Link to admin domain page for domain blocks in audit log ([PR #170](https://github.com/polyamspace/mastodon/pull/170))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
 - Oatstodon ([PR #76](https://github.com/polyamspace/mastodon/pull/76))
 - Homogay ([PR #173](https://github.com/polyamspace/mastodon/pull/173))
+
+
+### Misc/Fixes
+- Fix Vagrantfile ([69de91a](https://github.com/polyamspace/mastodon/commit/69de91a94c3e2f19a5c55722c3cdd639a0a6fb9d))
+- Remove serialisation of statuses_count ([PR #36](https://github.com/polyamspace/mastodon/pull/36))
+- Add additional paths to stylelint ignoreFiles ([PR #44](https://github.com/polyamspace/mastodon/pull/44))
+- Remove public access to streaming API ([PR #65](https://github.com/polyamspace/mastodon/pull/65))
+- Fix scope order warning in trends RefreshScheduler ([PR #191](https://github.com/polyamspace/mastodon/pull/191))
+- Use display name when adding featured tag from suggestion ([PR #211](https://github.com/polyamspace/mastodon/pull/211))
+- Set `default_content_type` default from `settings.yml` ([PR #215](https://github.com/polyamspace/mastodon/pull/215))
+- Fix keyboard navigation changing settings on radio buttons in local settings ([PR #216](https://github.com/polyamspace/mastodon/pull/216))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
