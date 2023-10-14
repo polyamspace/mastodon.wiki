@@ -71,6 +71,7 @@
 - Use display name when adding featured tag from suggestion ([PR #211](https://github.com/polyamspace/mastodon/pull/211))
 - Set `default_content_type` default from `settings.yml` ([PR #215](https://github.com/polyamspace/mastodon/pull/215))
 - Fix keyboard navigation changing settings on radio buttons in local settings ([PR #216](https://github.com/polyamspace/mastodon/pull/216))
+- Search in private index by default ([PR #248](https://github.com/polyamspace/mastodon/pull/248))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
