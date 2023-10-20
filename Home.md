@@ -9,6 +9,7 @@
 - Add setting to overwrite publish button text ([PR #27](https://github.com/polyamspace/mastodon/pull/27))
 - Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
 - Add further restrictions on user created invites ([PR #137](https://github.com/polyamspace/mastodon/pull/137))
+- Add ability to hide toots to moderation interface ([PR #228](https://github.com/polyamspace/mastodon/pull/228))
 
 ### Features
 - Add new sounds and allow user to select notification sound ([PR #3](https://github.com/polyamspace/mastodon/pull/3))
