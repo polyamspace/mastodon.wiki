@@ -40,6 +40,15 @@ admin:
       text: Simple text
       text_hint: Use this for simple recurring keywords and if you do not know regular expressions.
     updated_msg: Registration text filter successfully updated!
+  reports:
+    actions:
+      hide_description_html: The reported toots will be hidden and a strike will be recorded to help you escalate on future infractions by the same account.
+    hide_and_resolve: Hide toots
+    summary:
+      action_preambles:
+        hide_html: 'You are about to <strong>hide</strong> some of <strong>@%{acct}</strong>''s toots. This will:'
+      actions:
+        hide_html: Hide the offending toots behind a warning
   roles:
     privileges:
       bypass_invite_limits: Bypass invite restrictions
@@ -57,8 +66,24 @@ admin:
     trending_status_sensitive:
       desc_html: When trending toots are enable, allow toots with sensitive media to be elibible. Changes to this setting are not retroactive.
       title: Allow toots with sensitive media to trend
+  statuses:
+    reactions: Reactions
+  strikes:
+    actions:
+      hide_statuses: "%{name} has hidden %{target}'s toots"
+admin_mailer:
+  new_appeal:
+    actions:
+      hide_statuses: to hide their toots
 appearance:
   toot_layout: Toot layout
+disputes:
+  strikes:
+    title_actions:
+      hide_statuses: Toot hiding
+filters:
+  instance_filter:
+    title: Hidden by moderators
 invites:
   errors:
     daily_limit_reached: Daily limit of created invites reached
@@ -75,6 +100,14 @@ regex_validator:
 sounds:
   default: Boop
   laser: Laser
+user_mailer:
+  warning:
+    explanation:
+      hide_statuses: Some of your toots have been found to violate one or more community guidelines and have been subsequently hidden by the moderators of %{instance}.
+    subject:
+      hide_statuses: Your toots on %{acct} have been hidden
+    title:
+      hide_statuses: Toots hidden
 users:
   invalid_invite_request_text: This text includes forbidden words or expressions
 ```
@@ -100,6 +133,7 @@ simple_form:
       search_preview: Allow unauthenticated access to search
 ```
 ### en.json
+See [/app/javascript/flavours/polyam/locales/en.json](https://github.com/polyamspace/mastodon/blob/main/app/javascript/flavours/polyam/locales/en.json)
 ```json
 "account.featured_tags.empty": "This user doesn't feature any hashtags yet.",
 "account.request_follow": "Request follow",
@@ -116,5 +150,6 @@ simple_form:
 "status.is_thread": "This toot is part of a thread",
 "status.react": "React",
 "status.reactions.empty": "No one has reacted to this toot yet. When someone does, they will show up here.",
-"video.alt": "Show alt-text",
+"suggestions.dismiss": "Dismiss suggestion",
+"video.alt": "Show alt-text"
 ```
