@@ -125,6 +125,7 @@ simple_form:
       comment: Optional. You can enter for whom the invite is for, or reason for creating it
   labels:
     defaults:
+      setting_alt_text_reminder: Show confirmation dialog before tooting media without descriptions (applies to Glitch flavour only)
       setting_enable_rss: Enable RSS feed for your public toots
       setting_notification_sound: Notification Sound
       setting_visible_reactions: Number of visible emoji reactions
