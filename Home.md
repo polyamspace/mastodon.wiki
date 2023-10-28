@@ -17,7 +17,6 @@
 - Add syntax highlighting to code blocks ([PR #20](https://github.com/polyamspace/mastodon/pull/20))
 - Add emoji reactions ([PR #21](https://github.com/polyamspace/mastodon/pull/21))
 - Add alt-text modal ([PR #34](https://github.com/polyamspace/mastodon/pull/34))
-- Add alt-text reminder modal ([PR #94](https://github.com/polyamspace/mastodon/pull/94))
 - Add list of who reacted to a toot ([PR #141](https://github.com/polyamspace/mastodon/pull/141))
 
 ### UI changes
