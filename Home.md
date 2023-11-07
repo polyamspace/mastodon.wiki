@@ -75,6 +75,7 @@
 - Fix mentions being formatted with Markdown ([PR #253](https://github.com/polyamspace/mastodon/pull/253))
 - Fix threaded mode continuously editing same toot ([PR #254](https://github.com/polyamspace/mastodon/pull/254))
 - Fix editing in threaded mode adding additional local-only emoji ([PR #255](https://github.com/polyamspace/mastodon/pull/255))
+- Fix collapsed toot scrolling on focus ([PR #276](https://github.com/polyamspace/mastodon/pull/276))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
