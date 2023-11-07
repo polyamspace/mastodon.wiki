@@ -75,6 +75,9 @@
 - Fix mentions being formatted with Markdown ([PR #253](https://github.com/polyamspace/mastodon/pull/253))
 - Fix threaded mode continuously editing same toot ([PR #254](https://github.com/polyamspace/mastodon/pull/254))
 - Fix editing in threaded mode adding additional local-only emoji ([PR #255](https://github.com/polyamspace/mastodon/pull/255))
+- Fix possible duplicate keys in search ([PR #268](https://github.com/polyamspace/mastodon/pull/268))
+- Fix errors in dev ([PR #269](https://github.com/polyamspace/mastodon/pull/269))
+- Fix router props being added to permalinks ([PR #270](https://github.com/polyamspace/mastodon/pull/270))
 - Fix collapsed toot scrolling on focus ([PR #276](https://github.com/polyamspace/mastodon/pull/276))
 
 ## Changes now included in upstream
