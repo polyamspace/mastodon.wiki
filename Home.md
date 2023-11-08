@@ -79,6 +79,7 @@
 - Fix errors in dev ([PR #269](https://github.com/polyamspace/mastodon/pull/269))
 - Fix router props being added to permalinks ([PR #270](https://github.com/polyamspace/mastodon/pull/270))
 - Fix collapsed toot scrolling on focus ([PR #276](https://github.com/polyamspace/mastodon/pull/276))
+- Fix compose form being highlighted when replying to a toot ([PR #278](https://github.com/polyamspace/mastodon/pull/278))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
