@@ -55,6 +55,7 @@
 - Do not link to remote domains in audit log for blocks ([PR #172](https://github.com/polyamspace/mastodon/pull/172))
 - Add enabled/disabled filter to custom emojis ([PR #196](https://github.com/polyamspace/mastodon/pull/196))
 - Link to admin domain page for domain blocks in audit log ([PR #170](https://github.com/polyamspace/mastodon/pull/170))
+- Add preview for role badge colors ([PR #281](https://github.com/polyamspace/mastodon/pull/281))
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
