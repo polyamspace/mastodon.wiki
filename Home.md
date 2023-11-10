@@ -44,6 +44,7 @@
 - Add "Show threads" setting to home timeline ([PR #90](https://github.com/polyamspace/mastodon/pull/90))
 - Add featured tags to profiles ([PR #103](https://github.com/polyamspace/mastodon/pull/103))
 - Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
+- Change role badge color intensity ([PR #282](https://github.com/polyamspace/mastodon/pull/282))
 
 #### Backend
 - Re-add comments to invite form ([e22f6c6](https://github.com/polyamspace/mastodon/commit/e22f6c69aff4a450220e7c83b8181b7c60fbccd4), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
