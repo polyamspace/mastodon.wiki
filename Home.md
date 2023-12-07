@@ -46,6 +46,7 @@
 - Show first unread announcement by default ([PR #109](https://github.com/polyamspace/mastodon/pull/109))
 - Change role badge color intensity ([PR #282](https://github.com/polyamspace/mastodon/pull/282))
 - Add endorsed accounts to profiles ([PR #298](https://github.com/polyamspace/mastodon/pull/298))
+- Change icons to FontAwesome6 ([PR #323](https://github.com/polyamspace/mastodon/pull/323))
 
 #### Backend
 - Re-add comments to invite form ([e22f6c6](https://github.com/polyamspace/mastodon/commit/e22f6c69aff4a450220e7c83b8181b7c60fbccd4), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
