@@ -14,3 +14,19 @@ ENABLE_VANILLA=true RAILS_ENV=production bundle exec rails assets:precompile
 # Service files
 Environment="ENABLE_VANILLA=true"
 ```
+
+`DISABLED_SKINS`
+
+Polyam-glitch allows skins to be disabled. This is intended for single-user instances, where having multiple skins doesn't make sense. \
+It takes a comma-separated list of skin names. Note: their internal, or folder, names, so i.e `fairy-floss`, `oatstodon`, `homogay`. \
+The `default` skin can't be disabled as it's used as a fallback. \
+As with `ENABLE_VANILLA` assets need to be precompiled when changing this variable to avoid errors due to missing assets. \
+It is also used before reading `.env` files.
+```bash
+DISABLED_SKINS="fairy-floss,oatstodon" RAILS_ENV=production bundle exec rails assets:precompile
+```
+
+```systemd
+# Service files
+Environment="DISABLED_SKINS='fairy-floss,oatstodon'"
+```
