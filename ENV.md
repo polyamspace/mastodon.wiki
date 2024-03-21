@@ -34,5 +34,5 @@ Environment="DISABLED_SKINS='fairy-floss,oatstodon'"
 `TRENDS_TOOT_HALFLIFE`
 
 Changes the score half-life for trending toots. Defaults to 4. \
-Lower value recommended for larger instances. \
+Lower value recommended for larger instances.
 
