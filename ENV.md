@@ -30,3 +30,9 @@ DISABLED_SKINS="fairy-floss,oatstodon" RAILS_ENV=production bundle exec rails as
 # Service files
 Environment="DISABLED_SKINS='fairy-floss,oatstodon'"
 ```
+
+`TRENDS_TOOT_HALFLIFE`
+
+Changes the score half-life for trending toots. Defaults to 4. \
+Lower value recommended for larger instances. \
+
