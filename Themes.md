@@ -1,8 +1,8 @@
 ## Fairy Floss
-![Screenshot of web interface with Fairy Floss theme](https://github.com/polyamspace/mastodon/assets/117664621/559aae35-e259-40d3-b97b-dc215a901f57)
+![Screenshot of web interface with Fairy Floss theme](https://github.com/polyamspace/mastodon/assets/117664621/fd56ddfd-5ceb-4c14-9ad1-36ef711ac347)
 
 ## Oatstodon
-![Screenshot of the web interface with Oatstodon theme](https://github.com/polyamspace/mastodon/assets/117664621/9ba26252-7f02-4741-8a93-1a2c023fd126)
+![Screenshot of the web interface with Oatstodon theme](https://github.com/polyamspace/mastodon/assets/117664621/99fd4d95-0b52-426f-b7dd-df077163fd71)
 
 ## Homogay
-![Screenshot of the web interface with Homogay theme](https://github.com/polyamspace/mastodon/assets/117664621/6ea06ca5-4a8d-45bc-91f3-bf808e4650ef)
+![Screenshot of the web interface with Homogay theme](https://github.com/polyamspace/mastodon/assets/117664621/2889faf4-79bf-4321-b200-66737104cceb)
