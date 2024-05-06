@@ -4,7 +4,6 @@
 - Add option to limit max number of uses for invites to 1 ([c626e09](https://github.com/polyamspace/mastodon/commit/c626e09c3907e0f1a0b1d1f47aadb2dcb50efc29), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
 - Add option to disable search for logged out users ([9bcf12b](https://github.com/polyamspace/mastodon/commit/9bcf12bf10e32d41b90f6b0d64613f096f8b8fe7), [09c3650](https://github.com/polyamspace/mastodon/pull/13/commits/09c365022eb7afc80076653d0a852c1a9afcf2ac), [PR #136](https://github.com/polyamspace/mastodon/pull/136))
 - Add account request text filter ([PR #2](https://github.com/polyamspace/mastodon/pull/2), [9f55560](https://github.com/polyamspace/mastodon/pull/13/commits/9f55560d7ef3ce9e6a42b95faf59bb6529f41d01))
-- Add setting to customise favicon ([PR #7](https://github.com/polyamspace/mastodon/pull/7))
 - Add admin user setting override ([PR #9](https://github.com/polyamspace/mastodon/pull/9))
 - Add setting to overwrite publish button text ([PR #27](https://github.com/polyamspace/mastodon/pull/27))
 - Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
@@ -101,3 +100,4 @@
 - Reset language to default when cancelling a reply ([upstream/#2114](https://github.com/glitch-soc/mastodon/pull/2114), originally [PR #61](https://github.com/polyamspace/mastodon/pull/61))
 - Add visual indicator that image has alt text ([upstream/#2215](https://github.com/glitch-soc/mastodon/pull/2215), originally [PR #5](https://github.com/polyamspace/mastodon/pull/5))
 - Fix public timeline not indicating new toots when `onlyRemote` or `allowLocalOnly` is enabled ([upstream/#2336](https://github.com/glitch-soc/mastodon/pull/2336), originally [PR #193](https://github.com/polyamspace/mastodon/pull/193))
+- Add setting to customise favicon (Was removed because semi-broken, but re-added upstream, originally [PR #7](https://github.com/polyamspace/mastodon/pull/7))
