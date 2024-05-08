@@ -9,7 +9,6 @@
 - Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
 - Add further restrictions on user created invites ([PR #137](https://github.com/polyamspace/mastodon/pull/137))
 - Add ability to hide toots to moderation interface ([PR #228](https://github.com/polyamspace/mastodon/pull/228))
-- TODO
 - Add env var to disable skins ([PR #345](https://github.com/polyamspace/mastodon/pull/345))
 - Add Setting to customize dark/light skin in system skin ([PR #545](https://github.com/polyamspace/mastodon/pull/545))
 
@@ -50,6 +49,7 @@
 - Change role badge color intensity ([PR #282](https://github.com/polyamspace/mastodon/pull/282))
 - Add endorsed accounts to profiles ([PR #298](https://github.com/polyamspace/mastodon/pull/298))
 - Change icons to FontAwesome6 ([PR #323](https://github.com/polyamspace/mastodon/pull/323))
+- Fix pinned accounts editor using wrong components ([PR #361](https://github.com/polyamspace/mastodon/pull/361))
 - Remove `dangerous` from menu entries ([PR #381](https://github.com/polyamspace/mastodon/pull/381))
 - Show profile fields above bio again ([PR #444](https://github.com/polyamspace/mastodon/pull/444))
 - Remove warning stripes around CW input ([PR #453](https://github.com/polyamspace/mastodon/pull/453))
@@ -67,6 +67,8 @@
 - Add enabled/disabled filter to custom emojis ([PR #196](https://github.com/polyamspace/mastodon/pull/196))
 - Link to admin domain page for domain blocks in audit log ([PR #170](https://github.com/polyamspace/mastodon/pull/170))
 - Add preview for role badge colors ([PR #281](https://github.com/polyamspace/mastodon/pull/281))
+- Fix policy display for domain blocks with none severity ([PR #358](https://github.com/polyamspace/mastodon/pull/358))
+- Add FontAwesome icons to admin/settings view ([PR #521](https://github.com/polyamspace/mastodon/pull/521)) 
 
 ### Themes
 - Fairy Floss ([PR #15](https://github.com/polyamspace/mastodon/pull/15))
@@ -93,7 +95,8 @@
 - Fix collapsed toot scrolling on focus ([PR #276](https://github.com/polyamspace/mastodon/pull/276))
 - Fix compose form being highlighted when replying to a toot ([PR #278](https://github.com/polyamspace/mastodon/pull/278))
 - Disable vanilla flavour by default ([PR #307](https://github.com/polyamspace/mastodon/pull/307))
-- Add subresource integrity for assets loaded by theming system ([PR #311](https://github.com/polyamspace/mastodon/pull/311))
+- Fix label method for flavour and skin in admin settings ([PR #313](https://github.com/polyamspace/mastodon/pull/313))
+- Fix domain block export when only rejecting reports ([PR #362](https://github.com/polyamspace/mastodon/pull/362))
 
 ## Changes now included in upstream
 - Fix missing link style in admin.scss ([upstream/#2007](https://github.com/glitch-soc/mastodon/pull/2007), originally [3675b0b](https://github.com/polyamspace/mastodon/commit/3675b0b21612441c6dfc33265c44b7059b319f44))
@@ -109,4 +112,5 @@
 - Reset language to default when cancelling a reply ([upstream/#2114](https://github.com/glitch-soc/mastodon/pull/2114), originally [PR #61](https://github.com/polyamspace/mastodon/pull/61))
 - Add visual indicator that image has alt text ([upstream/#2215](https://github.com/glitch-soc/mastodon/pull/2215), originally [PR #5](https://github.com/polyamspace/mastodon/pull/5))
 - Fix public timeline not indicating new toots when `onlyRemote` or `allowLocalOnly` is enabled ([upstream/#2336](https://github.com/glitch-soc/mastodon/pull/2336), originally [PR #193](https://github.com/polyamspace/mastodon/pull/193))
+- Add subresource integrity for assets loaded by theming system (Upstream refactored theming system including this, originally [PR #311](https://github.com/polyamspace/mastodon/pull/311))
 - Add setting to customise favicon (Was removed because semi-broken, but re-added upstream, originally [PR #7](https://github.com/polyamspace/mastodon/pull/7))
