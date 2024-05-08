@@ -9,6 +9,7 @@
 - Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
 - Add further restrictions on user created invites ([PR #137](https://github.com/polyamspace/mastodon/pull/137))
 - Add ability to hide toots to moderation interface ([PR #228](https://github.com/polyamspace/mastodon/pull/228))
+- Add Setting to customize dark/light skin in system skin ([PR #545](https://github.com/polyamspace/mastodon/pull/545))
 
 ### Features
 - Add new sounds and allow user to select notification sound ([PR #3](https://github.com/polyamspace/mastodon/pull/3))
@@ -17,6 +18,7 @@
 - Add emoji reactions ([PR #21](https://github.com/polyamspace/mastodon/pull/21))
 - Add alt-text modal ([PR #34](https://github.com/polyamspace/mastodon/pull/34))
 - Add list of who reacted to a toot ([PR #141](https://github.com/polyamspace/mastodon/pull/141))
+- Add user setting to customize dark/light skin in system skin([PR #550](https://github.com/polyamspace/mastodon/pull/550))
 
 ### UI changes
 
@@ -46,6 +48,11 @@
 - Change role badge color intensity ([PR #282](https://github.com/polyamspace/mastodon/pull/282))
 - Add endorsed accounts to profiles ([PR #298](https://github.com/polyamspace/mastodon/pull/298))
 - Change icons to FontAwesome6 ([PR #323](https://github.com/polyamspace/mastodon/pull/323))
+- Remove `dangerous` from menu entries ([PR #381](https://github.com/polyamspace/mastodon/pull/381))
+- Show profile fields above bio again ([PR #444](https://github.com/polyamspace/mastodon/pull/444))
+- Remove warning stripes around CW input ([PR #453](https://github.com/polyamspace/mastodon/pull/453))
+- Add instance limits to about ([PR #528](https://github.com/polyamspace/mastodon/pull/528))
+- Change design of icon buttons in account relationships ([PR #539](https://github.com/polyamspace/mastodon/pull/539))
 
 #### Backend
 - Re-add comments to invite form ([e22f6c6](https://github.com/polyamspace/mastodon/commit/e22f6c69aff4a450220e7c83b8181b7c60fbccd4), [47e57d0](https://github.com/polyamspace/mastodon/pull/13/commits/47e57d09c186196316f113f09150150ddfb9c991))
