@@ -9,6 +9,8 @@
 - Add setting to allow toots with sensitive media attachments to trend ([PR #73](https://github.com/polyamspace/mastodon/pull/73))
 - Add further restrictions on user created invites ([PR #137](https://github.com/polyamspace/mastodon/pull/137))
 - Add ability to hide toots to moderation interface ([PR #228](https://github.com/polyamspace/mastodon/pull/228))
+- TODO
+- Add env var to disable skins ([PR #345](https://github.com/polyamspace/mastodon/pull/345))
 - Add Setting to customize dark/light skin in system skin ([PR #545](https://github.com/polyamspace/mastodon/pull/545))
 
 ### Features
