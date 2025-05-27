@@ -1,11 +1,3 @@
-## Exclusive Lists
-Exclusive lists are list that exclude users on that list from the home timeline.
-So if you follow some bots or a lot of users, you can add them to an exclusive list and keep your timeline clean.
-To convert a regular list to an exclusive list, open the column settings and activate "Hide users on this list from home timeline"
-![Screenshot_2023-03-22_19-01-29](https://user-images.githubusercontent.com/117664621/226996556-ce4717b5-7e70-4dae-9aa0-589dae3dbe79.png)
-
-This feature was introduced in [PR #1](https://github.com/polyamspace/mastodon/pull/1)
-
 ## User Selectable Notification Sound
 Users can select which notification sound plays when receiving a notification.
 The setting can be found in Preferences > Notifications
