@@ -1,4 +1,4 @@
-`ENABLE_VANILLA`
+## `ENABLE_VANILLA`
 
 Polyam-glitch doesn't have the vanilla flavour enabled by default.
 In order for the vanilla flavour to be usable `ENABLE_VANILLA=true` has to be set.
@@ -15,7 +15,7 @@ ENABLE_VANILLA=true RAILS_ENV=production bundle exec rails assets:precompile
 Environment="ENABLE_VANILLA=true"
 ```
 
-`DISABLED_SKINS`
+## `DISABLED_SKINS`
 
 Polyam-glitch allows skins to be disabled. This is intended for single-user instances, where having multiple skins doesn't make sense. \
 It takes a comma-separated list of skin names. Note: their internal, or folder, names, so i.e `fairy-floss` and `homogay`. \
@@ -31,7 +31,7 @@ DISABLED_SKINS="fairy-floss,homogay" RAILS_ENV=production bundle exec rails asse
 Environment="DISABLED_SKINS='fairy-floss,homogay'"
 ```
 
-`TRENDS_TOOT_HALFLIFE`
+## `TRENDS_TOOT_HALFLIFE`
 
 Changes the score half-life for trending toots. Defaults to 4. \
 Lower value recommended for larger instances.
