@@ -8,7 +8,7 @@ Note that enabling flavours greatly increase compile times.
 
 ## `ENABLE_VANILLA`
 
-> :warning: **This variable is deprecated. Use** `ENABLED_FLAVOURS` ``instead**
+> :warning: **This variable is deprecated. Use** `ENABLED_FLAVOURS` **instead**
 
 Polyam-glitch doesn't have the vanilla flavour enabled by default. \
 In order for the vanilla flavour to be usable `ENABLE_VANILLA=true` has to be set. \
