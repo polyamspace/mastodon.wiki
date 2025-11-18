@@ -1,7 +1,17 @@
+## `ENABLED_FLAVOURS`
+
+This variable determines which flavours are enabled and defaults to 'polyam'. \
+To enable all flavours, add `ENABLED_FLAVOURS='vanilla,glitch,polyam'` to the production env file. \
+Note that enabling flavours greatly increase compile times.
+
+> :warning: **Make sure** `assets:clobber` **and** `assets:precompile` **has been run after changing this variable as otherwise assets won't be available or removed**
+
 ## `ENABLE_VANILLA`
 
-Polyam-glitch doesn't have the vanilla flavour enabled by default.
-In order for the vanilla flavour to be usable `ENABLE_VANILLA=true` has to be set.
+> :warning: **This variable is deprecated. Use** `ENABLED_FLAVOURS` ``instead**
+
+Polyam-glitch doesn't have the vanilla flavour enabled by default. \
+In order for the vanilla flavour to be usable `ENABLE_VANILLA=true` has to be set. \
 Similar to `RAILS_ENV` this var is used before loading of `.env` files.
 
 > :warning: **Run** `assets:precompile` **with** `ENABLE_VANILLA=true` **before starting services as otherwise people selecting vanilla will receive errors**
