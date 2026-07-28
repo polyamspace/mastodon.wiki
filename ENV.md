@@ -11,7 +11,7 @@ Note that enabling flavours greatly increase compile times.
 Polyam-glitch allows skins to be disabled. This is intended for single-user instances, where having multiple skins doesn't make sense. \
 It takes a comma-separated list of skin names. Note: their internal, or folder, names, so i.e `fairy-floss` and `homogay`. \
 The `system` and therefor `default` and `mastodon-light` skins can't be disabled \
-As with `ENABLE_VANILLA` assets need to be precompiled when changing this variable to avoid errors due to missing assets. \
+As with `ENABLED_FLAVOURS` assets need to be precompiled when changing this variable to avoid errors due to missing assets. \
 It is also used before reading `.env` files.
 ```bash
 DISABLED_SKINS="fairy-floss,homogay" RAILS_ENV=production bundle exec rails assets:precompile
