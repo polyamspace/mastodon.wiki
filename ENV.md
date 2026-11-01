@@ -27,3 +27,6 @@ Environment="DISABLED_SKINS='fairy-floss,homogay'"
 Changes the score half-life for trending toots. Defaults to 4. \
 Lower value recommended for larger instances.
 
+## `SOURCE_BASE_URL`
+
+This var now allows `{repository}` which is then replaced by the value of `GITHUB_REPOSITORY`.
